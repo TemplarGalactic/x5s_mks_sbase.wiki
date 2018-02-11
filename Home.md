@@ -5,6 +5,9 @@ Welcome to the x5s_mks_sbase wiki!
 * Offical \(Smoothieware Edge\) Firmware - [https://github.com/Smoothieware/Smoothieware/blob/edge/FirmwareBin/firmware-latest.bin](https://github.com/Smoothieware/Smoothieware/blob/edge/FirmwareBin/firmware-latest.bin)
 * Offical \(Marlin 2.0 beta\) Firmware - [https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x](https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x)
 
+## Unofficial Config files
+
+* Smoothieware For X5S** \(recommended: latest stable Smoothieware\) **for MKS Sbase V1.3** - [https://github.com/TemplarGalactic/x5s_mks_sbase/blob/master/Files/Config/config.txt](https://github.com/TemplarGalactic/x5s_mks_sbase/blob/master/Files/Config/config.txt)
 
 ## Troubleshooting/General 3D Printing Tips
 
