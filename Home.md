@@ -2,7 +2,7 @@ Welcome to the x5s_mks_sbase wiki!
 
 ## Official Firmware
 
-* Offical \Smoothieware Edge\) Firmware - [https://github.com/Smoothieware/Smoothieware/blob/edge/FirmwareBin/firmware-latest.bin](https://github.com/Smoothieware/Smoothieware/blob/edge/FirmwareBin/firmware-latest.bin)
+* Offical \(Smoothieware Edge\) Firmware - [https://github.com/Smoothieware/Smoothieware/blob/edge/FirmwareBin/firmware-latest.bin](https://github.com/Smoothieware/Smoothieware/blob/edge/FirmwareBin/firmware-latest.bin)
 * Offical \(Marlin 2.0 beta\) Firmware - [https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x](https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x)
 
 
